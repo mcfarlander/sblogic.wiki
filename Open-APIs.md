@@ -1,4 +1,4 @@
-A number of open APIs are used but the service layer.
+A number of open APIs are used but the service layer. These are public GET requests. The responses are represented as model classes.
 
 Location of the International Space Station (ISS): http://api.open-notify.org/iss-now.json
 
